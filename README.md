@@ -9,12 +9,13 @@ A local, music player for macOS and iOS (Optimized for Horizontal Orientation) b
 ---
 ## Screenshots & Demo
 
-| Home Dashboard & Queue | Dynamic Synced Lyrics | IOS Support | 
-| :---: | :---: |
-| ![Home Dashboard](<img src="/docs/screenshots/desktop-home.png" width="420">) | ![Lyric View](<img src="/docs/screenshots/lyric-view.png" width="420">) | ![IOS View](<img src="/docs/screenshots/ios-home.png" width="420">) |
+| Home Dashboard & Queue | Dynamic Synced Lyrics | iOS Support |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/desktop-home.png" width="320" alt="Home Dashboard"> | <img src="docs/screenshots/lyric-view.png" width="320" alt="Lyric View"> | <img src="docs/screenshots/ios-home.png" width="320" alt="iOS View"> |
 
 ### Interactive Waveform & Spinning Vinyl
-![Video View Demo](https://github.com/user-attachments/assets/cb2cabb0-e529-4486-9cb8-3e6ab2840249)
+
+https://github.com/user-attachments/assets/cb2cabb0-e529-4486-9cb8-3e6ab2840249
 ---
 
 ## Key Features
