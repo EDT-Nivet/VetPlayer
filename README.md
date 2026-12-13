@@ -7,10 +7,10 @@ A local, music player for macOS and iOS (Optimized for Horizontal Orientation) b
 
 | Home Dashboard & Queue | Dynamic Synced Lyrics | IOS Support | 
 | :---: | :---: |
-| ![Home Dashboard](<img src="/docs/screenshots/desktop-home.heic" width="420">) | ![Lyric View](<img src="/docs/screenshots/lyric-view.heic" width="420">) | ![IOS View](<img src="docs/screenshots/ios-home.png" width="420">) |
+| ![Home Dashboard](<img src="/docs/screenshots/desktop-home.heic" width="420">) | ![Lyric View](<img src="/docs/screenshots/lyric-view.heic" width="420">) | ![IOS View](<img src="/docs/screenshots/ios-home.png" width="420">) |
 
 ### Interactive Waveform & Spinning Vinyl
-![Video View Demo](<img src="docs/screenshots/video-player.gif" width="420">)
+![Video View Demo](<img src="/docs/screenshots/video-player.gif" width="420">)
 ---
 
 ## Key Features
